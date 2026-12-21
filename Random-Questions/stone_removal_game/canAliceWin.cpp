@@ -11,7 +11,7 @@ public:
             doesAliceWin = false;
             return (doesAliceWin);
         }
-        
+
         turn = 0;
         removal_stone = 10;
         while (n >= removal_stone)
