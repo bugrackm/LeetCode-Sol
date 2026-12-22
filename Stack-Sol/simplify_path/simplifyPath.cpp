@@ -24,7 +24,9 @@ public:
         while (path[i])
         {
             if (!(i == 0) && path[i + 1] == '\0' && path[i] == '/')
-                path[i] = '\0';
+            {
+                path.erase(i);
+            }
             i++;
         }
 
